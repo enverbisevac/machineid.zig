@@ -1,0 +1,12 @@
+# Zig build artifacts
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Local build/runtime scratch
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.pdb
